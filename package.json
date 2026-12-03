@@ -23,12 +23,15 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.0",
-    "@priors/mcp": "0.19.1",
-    "@priors/x402": "0.8.9",
+    "@priors/mcp": "0.21.4",
+    "@priors/x402": "0.9.0",
     "@x402/core": "~2.29.0",
     "@x402/evm": "~2.29.0",
     "@x402/express": "^2.29.0",
     "ethers": "^6.13.4",
     "express": "^5.2.1"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
   }
 }
