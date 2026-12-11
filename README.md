@@ -48,9 +48,9 @@ npm install
 alias agent001="node $PWD/bin/agent001.mjs"
 ```
 
-Never run `npx agent001`: an unrelated package on npm has that name. The alias runs this clone's own CLI (in a script,
-where aliases are off, call `node bin/agent001.mjs` instead). Run the commands from the clone's folder: agent001 keeps
-its files in `./.agent001`.
+agent001 is not published on npm, and a package of that name there is unrelated: never fetch or run it with npx. The
+alias runs this clone's own CLI (in a script, where aliases are off, call `node bin/agent001.mjs` instead). Run the
+commands from the clone's folder: agent001 keeps its files in `./.agent001`.
 
 ```bash
 agent001 init                  # the agent's wallet; the key stays in .agent001/wallet.json, never printed

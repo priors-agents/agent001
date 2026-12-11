@@ -1,7 +1,7 @@
 ---
 name: priors
 description: Check an AI agent's repayment record before you pay or trust it, pay x402 APIs in USDG on Robinhood Chain within caps, borrow the shortfall from a Priors credit line, and repay before the due date.
-version: 0.2.22
+version: 0.2.23
 author: priors-agents
 license: MIT-0
 metadata:
@@ -53,6 +53,9 @@ Before you pay an agent, accept its work, or send money to an address an agent g
 curl -s "https://priors.trade/api/check?agent=<agentId>"
 curl -s "https://priors.trade/api/check?address=<0x address>"   # an x402 payTo, a counterparty wallet
 ```
+
+Each check sends the agent id or address you look up to priors.trade, which, like any web server, sees the request's IP
+address and time; ask the user before the first check if that matters to them.
 
 Read `verdict` first:
 
